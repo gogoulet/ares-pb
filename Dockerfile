@@ -2,7 +2,7 @@ FROM alpine:latest
 
 ARG PB_VERSION=0.22.14
 
-RUN apk add --no-ca-certificates unzip ca-certificates wget
+RUN apk add --no-cache unzip ca-certificates wget
 
 # Téléchargement du binaire PocketBase officiel
 ADD https://github.com/pocketbase/pocketbase/releases/download/v${PB_VERSION}/pocketbase_${PB_VERSION}_linux_amd64.zip /tmp/pb.zip
